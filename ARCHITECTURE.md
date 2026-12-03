@@ -7,7 +7,7 @@ All text processing happens client-side — no server requests are made during c
 
 ## Directory Layout
 
-```
+```text
 src/
 ├── app/                  # Next.js App Router pages, layout, and global styles
 │   ├── globals.css       # Global styles + all tool-specific styles

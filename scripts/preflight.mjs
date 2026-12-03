@@ -273,10 +273,7 @@ function collectCssFiles(dir, out = []) {
   return out;
 }
 
-const cssFiles = [
-  ...collectCssFiles('src'),
-  ...collectCssFiles('packages/core/src'),
-];
+const cssFiles = [...collectCssFiles('src'), ...collectCssFiles('packages/core/src')];
 const cssPerformance = /transition(-property)?\s*:\s*(all\b)|\btransition-all\b/;
 const offenders = [];
 for (const file of cssFiles) {
@@ -288,7 +285,9 @@ for (const file of cssFiles) {
 if (offenders.length === 0) {
   ok('No generic transition-all / transition-property: all in CSS files');
 } else {
-  error(`Generic transition-all found in: ${offenders.join(', ')}. Refactor to specific composite properties.`);
+  error(
+    `Generic transition-all found in: ${offenders.join(', ')}. Refactor to specific composite properties.`
+  );
 }
 
 // ═════════════════════════════════════════════════════════════════════════════

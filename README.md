@@ -93,7 +93,7 @@ Built with [Next.js](https://nextjs.org/) and the [ItsJust Core](https://github.
 Enable **Line-by-line mode** in the sidebar to convert each line independently.
 Useful for batch-converting a list of items:
 
-```
+```text
 Input:                    Output (PascalCase):
 first name                FirstName
 last_name                 LastName
@@ -162,7 +162,7 @@ docker compose up
 
 ## Project Structure
 
-```
+```text
 src/
 ├── app/                # Next.js app router pages and styles
 ├── lib/                # SEO helpers and shared utilities
