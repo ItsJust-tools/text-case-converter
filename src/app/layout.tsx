@@ -1,3 +1,7 @@
+import { ThemeProvider, ToastProvider } from '@itsjust/core';
+import { toolConfig } from '@/tool';
+import './globals.css';
+
 export { generateSeoMetadata as generateMetadata } from '@/lib/seo';
 
 export default function RootLayout({
@@ -27,7 +31,9 @@ export default function RootLayout({
         <a href="#main-content" className="skip-nav">
           Skip to main content
         </a>
-        {children}
+        <ThemeProvider toolTheme={toolConfig.theme}>
+          <ToastProvider>{children}</ToastProvider>
+        </ThemeProvider>
       </body>
     </html>
   );
